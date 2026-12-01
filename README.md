@@ -20,7 +20,7 @@
 <table align="center">
   <tr>
     <td width="60%">
-      <p>🎓 <b>Background:</b> 3rd Year B.Tech CSE at Oriental University, Indore</p>
+      <p>🎓 <b>Background:</b> 4th Year B.Tech CSE at Oriental University, Indore</p>
       <p>🚀 <b>Expertise:</b> Architecting production-grade SaaS platforms with RBAC & real-time sync</p>
       <p>🛠️ <b>Philosophy:</b> Solving business problems with scalable, clean code.</p>
       <p>📧 <b>Contact:</b> <a href="mailto:heyitsadityaraj@gmail.com">heyitsadityaraj@gmail.com</a></p>
